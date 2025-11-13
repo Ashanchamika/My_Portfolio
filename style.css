@@ -1,0 +1,118 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f0f0f0;
+  color: #333;
+  text-align: center;
+  transition: background 0.5s, color 0.5s;
+  padding: 40px;
+  overflow-x: hidden;
+}
+
+.highlight {
+  color: rgb(78, 179, 78);
+  transition: color 0.4s;
+}
+
+/* Buttons */
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: black;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: limegreen;
+  color: black;
+}
+
+/* Header */
+#mainHeader {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.8s ease;
+}
+
+#mainHeader.hide {
+  opacity: 0;
+  transform: translateY(-80px);
+}
+
+/* Projects base */
+
+#projects h2{
+    font-size: 50px;
+    color: aqua;
+    
+}
+
+#projects {
+  opacity: 0;
+  transform: translateY(50px) scale(0.9);
+  transition: all 1s cubic-bezier(0.25, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+#projects.show {
+  opacity: 1;
+  transform: translateY(0) scale(1.05); /* Comes up + zooms slightly */
+  pointer-events: all;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Cards */
+.project-card {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 60%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease;
+}
+.project-card:hover {
+  transform: scale(1.03);
+}
+
+/* Dark mode */
+.dark {
+  background: #111;
+  color: #f0f0f0;
+}
+.dark .project-card {
+  background: #222;
+  color: #fff;
+}
+.dark .highlight {
+  color: violet;
+}
+
+/* Text */
+#first {
+  font-size: 30px;
+}
+
+/* Back Button */
+#backBtn {
+  background: #444;
+  margin-top: 30px;
+}
+#backBtn:hover {
+  background: crimson;
+  color: white;
+}
